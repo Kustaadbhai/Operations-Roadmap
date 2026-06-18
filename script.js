@@ -1,4 +1,3 @@
-<script>
 /* ============================================================
    DATA MODEL — single source both views read from
    ============================================================ */
@@ -279,4 +278,3 @@ $("#intakeDownload").onclick=()=>{
 
 /* init */
 renderPhases(); renderPillars(); renderRSI(); renderLedger(); renderBriefs(); renderGlossary();
-</script>
