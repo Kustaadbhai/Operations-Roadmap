@@ -1,3 +1,5 @@
+(function(){
+function __init(){
 /* ============================================================
    DATA MODEL — single source both views read from
    ============================================================ */
@@ -278,3 +280,11 @@ $("#intakeDownload").onclick=()=>{
 
 /* init */
 renderPhases(); renderPillars(); renderRSI(); renderLedger(); renderBriefs(); renderGlossary();
+
+}
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', __init);
+} else {
+  __init();
+}
+})();
