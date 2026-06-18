@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Operations Install Roadmap — GHL Success Path</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="client">
+<script src="script.js"></script>
+<!-- ================= TOP COMMAND BAR ================= -->
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <span class="dot">GS</span>
+      <span>GHL Success Path<small>Operations Install Roadmap</small></span>
+    </div>
+    <div class="topbar-spacer"></div>
+    <div class="viewswitch" id="viewswitch">
+      <button class="active" data-view="client">Client View</button>
+      <button data-view="admin">Internal Admin</button>
+    </div>
+  </div>
+</header>
+
+<div class="shell">
+<div class="layout">
+
+  <!-- ================= SIDE NAV ================= -->
+  <nav class="sidenav" id="sidenav">
+    <h4>Start here</h4>
+    <div class="navlink active" data-page="welcome"><span class="ix">00</span> Welcome &amp; how this works</div>
+    <div class="navlink" data-page="roadmap"><span class="ix">01</span> The install roadmap</div>
+
+    <h4>Your operation</h4>
+    <div class="navlink" data-page="pillars"><span class="ix">02</span> The 5 Pillars</div>
+    <div class="navlink" data-page="opsmap"><span class="ix">03</span> Operations Map &amp; RSI</div>
+    <div class="navlink" data-page="ledger"><span class="ix">04</span> Leak Ledger</div>
+    <div class="navlink" data-page="brief"><span class="ix">05</span> Weekly Operations Brief</div>
+
+    <h4>The agreement</h4>
+    <div class="navlink" data-page="roles"><span class="ix">06</span> Who owns what</div>
+    <div class="navlink" data-page="glossary"><span class="ix">07</span> Glossary</div>
+
+    <h4>Intake</h4>
+    <div class="navlink" data-page="intake"><span class="ix">08</span> Practice intake</div>
+  </nav>
+
+  <!-- ================= MAIN ================= -->
+  <main class="main" id="main">
+
+    <!-- ---------- WELCOME / HOW IT WORKS ---------- -->
+    <section class="page active" data-page="welcome">
+      <div class="eyebrow">Welcome to the engagement</div>
+      <h1 class="title">Your operations department. <span class="grn">Installed, run, and reported on.</span></h1>
+      <p class="lede">This is your single source of truth for the next 30 days and beyond. It lays out the full install — every phase, every milestone, what we own, what you own, and how we keep you informed. You signed up for an outcome, not a software project. This is how we get there.</p>
+
+      <div class="principles">
+        <div class="principle">
+          <div class="k">Principle 01</div>
+          <h3>No surprises.</h3>
+          <p>Every deliverable, meeting, and dependency is mapped in here. If something isn't in this document, it gets added in writing before it happens.</p>
+        </div>
+        <div class="principle">
+          <div class="k">Principle 02</div>
+          <h3>You stop logging in.</h3>
+          <p>The point of this engagement is that you exit the day-to-day operational layer of your practice. By Week 3, our team runs the engine. By Week 4, you review reports — you don't build systems.</p>
+        </div>
+      </div>
+
+      <div class="panel" style="margin-top:20px">
+        <div class="eyebrow" style="margin-bottom:8px">How to read this portal</div>
+        <p class="lede" style="font-size:14.5px">Three things to know before you click around:</p>
+        <div class="ownrow" style="margin-top:14px">
+          <div class="col">
+            <b>The roadmap</b>
+            <ul>
+              <li>Six phases, from onboarding to managed operations</li>
+              <li>Each ends in a numbered milestone (M0–M4)</li>
+              <li>Green = done · outlined = upcoming</li>
+            </ul>
+          </div>
+          <div class="col">
+            <b>Your operation</b>
+            <ul>
+              <li>The 5 Pillars are how we slice your practice</li>
+              <li>Each Pillar gets an RSI score, 0–100</li>
+              <li>The Leak Ledger ranks every leak by $/month</li>
+            </ul>
+          </div>
+          <div class="col">
+            <b>Staying informed</b>
+            <ul>
+              <li>One Weekly Operations Brief — 10 min to read</li>
+              <li>No status meetings, only approvals &amp; reviews</li>
+              <li>The glossary explains every term you'll hear</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="callout">
+        <b>First step:</b> complete the <a href="#" data-jump="intake" style="color:var(--signal);font-weight:700">Practice Intake</a> (about 10 minutes). It's what lets us start your Operational Audit on Day 2 instead of Day 5.
+      </div>
+
+      <div class="foot">
+        <span>GHL Success Path · The Business Operations Success Suite</span>
+        <span>Engagement Roadmap · v1.0 · Issued at kickoff</span>
+      </div>
+    </section>
+
+    <!-- ---------- ROADMAP ---------- -->
+    <section class="page" data-page="roadmap">
+      <div class="eyebrow">The 30-day install &amp; beyond</div>
+      <h1 class="title">Onboarded in days. <span class="grn">Self-running by month's end.</span></h1>
+      <p class="lede">No six-month implementation. No giant scoping doc. We've installed this engine for practices like yours before — here's the exact sequence, phase by phase.</p>
+
+      <div class="admin-only adminbadge inline" style="margin-top:18px">Admin mode · toggle phase completion below</div>
+
+      <!-- client progress strip -->
+      <div class="progress-strip" id="progressStrip" style="margin-top:20px"></div>
+
+      <div class="panel">
+        <div class="phaserail" id="phaserail"></div>
+      </div>
+
+      <div class="callout">
+        <b>"Full engine, phased."</b> Capture &amp; Scheduling go live first (Weeks 2–3). Treatment Acceptance, Recall &amp; Reactivation, and the full Practice Intelligence dashboard roll out across Months 2–5 — each as its own mini-milestone (M5.1, M5.2…). You get wins early and compounding leverage later.
+      </div>
+
+      <div class="foot">
+        <span>6 phases · 5 milestones + phased rollout</span>
+        <span>Guarantee restated at M4</span>
+      </div>
+    </section>
+
+    <!-- ---------- PILLARS ---------- -->
+    <section class="page" data-page="pillars">
+      <div class="eyebrow">How we slice your practice</div>
+      <h1 class="title">The 5 Operational Pillars.</h1>
+      <p class="lede">Every service practice runs on the same five operational systems. We audit, score, and rebuild each one. The colored tags show which <b>Automation Vectors</b> — Speed, Consistency, Recovery, Visibility — we use to fix the leaks in that Pillar.</p>
+
+      <div class="grid-3" id="pillarGrid" style="margin-top:22px"></div>
+
+      <div class="panel" style="margin-top:18px">
+        <div class="eyebrow" style="margin-bottom:10px">The 4 Automation Vectors</div>
+        <div class="grid-2">
+          <div><span class="vtag v1">V1 · SPEED</span> <p style="font-size:13px;color:#424b58;margin-top:7px">Instant-response engines. Every new-patient inquiry engaged in under 60 seconds — web, missed call, after-hours.</p></div>
+          <div><span class="vtag v2">V2 · CONSISTENCY</span> <p style="font-size:13px;color:#424b58;margin-top:7px">Workflow orchestration. Confirmations, reminders, intake, and forms fire the same way every single time.</p></div>
+          <div><span class="vtag v3">V3 · RECOVERY</span> <p style="font-size:13px;color:#424b58;margin-top:7px">Reactivation loops. Overdue hygiene recall, lapsed patients, and unscheduled treatment brought back to the chair.</p></div>
+          <div><span class="vtag v4">V4 · VISIBILITY</span> <p style="font-size:13px;color:#424b58;margin-top:7px">The live KPI command center. Production, source attribution, and recovery dollars — visible without you logging in.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ---------- OPS MAP / RSI ---------- -->
+    <section class="page" data-page="opsmap">
+      <div class="eyebrow">Your one-page command document</div>
+      <h1 class="title">Operations Map &amp; RSI scores.</h1>
+      <p class="lede">Each Pillar is scored on the <b>Operational RSI</b> scale (0–100). Below 30 is the Critical Leak Zone, 31–69 is the Friction Zone, 70+ is Optimized. The headline number is your composite Operational Health Index.</p>
+
+      <div class="healthindex" style="margin-top:22px">
+        <div class="big" id="ohi">42</div>
+        <div class="meta">
+          <h3>Operational Health Index</h3>
+          <p>Composite across all 5 Pillars at baseline. We re-score at M4 (Week 4) against this number — the delta is your recovery, in black and white.</p>
+        </div>
+        <div class="admintax">
+          <div class="lbl">Admin Tax / month</div>
+          <div class="amt"><span id="adminTaxNum">$8,000</span></div>
+        </div>
+      </div>
+
+      <div class="admin-only adminctl">
+        <h4>Adjust RSI scores (admin) — updates gauges &amp; composite live</h4>
+        <div id="rsiEditors"></div>
+      </div>
+
+      <div class="rsi-grid" id="rsiGrid" style="margin-top:6px"></div>
+
+      <div class="callout">
+        <b>Read it like a map:</b> red Pillars get built first (biggest leak, fastest payback). The install sequence on the roadmap is driven directly by these scores.
+      </div>
+    </section>
+
+    <!-- ---------- LEAK LEDGER ---------- -->
+    <section class="page" data-page="ledger">
+      <div class="eyebrow">Every leak, ranked by dollars</div>
+      <h1 class="title">The Leak Ledger.</h1>
+      <p class="lede">This is the audit deliverable: every operational leak we found, ranked by monthly dollar cost, mapped to its Pillar and the Vector that fixes it. It is also your guarantee — we commit to surfacing at least two leaks you didn't know you had.</p>
+
+      <div class="panel" style="margin-top:22px">
+        <div class="admin-only adminbadge inline" style="margin-bottom:14px">Admin mode · sample ledger shown — replace per client during audit</div>
+        <table class="ledger" id="ledgerTable"></table>
+      </div>
+
+      <div class="callout">
+        In dental, the single biggest line is almost always <b>unscheduled (diagnosed-but-unbooked) treatment</b> sitting in the practice management system. Recovering it is usually the fastest path to paying for the entire engagement.
+      </div>
+    </section>
+
+    <!-- ---------- WEEKLY BRIEF ---------- -->
+    <section class="page" data-page="brief">
+      <div class="eyebrow">Your standing weekly scorecard</div>
+      <h1 class="title">The Weekly Operations Brief.</h1>
+      <p class="lede">One message a week. Your numbers, the hours we gave back, what we ran, and what we're optimizing next. Ten minutes to read — that's your entire time commitment once the engine is live.</p>
+
+      <div class="panel" style="margin-top:22px">
+        <div id="briefFeed"></div>
+        <div class="admin-only adminctl" style="margin-top:16px">
+          <h4>Post a new brief entry (admin)</h4>
+          <div class="fgrid">
+            <div class="field"><label>Headline</label><input id="briefH" placeholder="e.g. First reactivated patient booked"></div>
+            <div class="field"><label>Date label</label><input id="briefD" placeholder="e.g. Week 3 · Mon"></div>
+            <div class="field full"><label>Note</label><textarea id="briefN" placeholder="What happened, what's next."></textarea></div>
+          </div>
+          <button class="btn green" id="briefAdd" style="margin-top:12px">Post brief entry</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ---------- ROLES ---------- -->
+    <section class="page" data-page="roles">
+      <div class="eyebrow">No ambiguity, by design</div>
+      <h1 class="title">Who owns what.</h1>
+      <p class="lede">From M3 onward, operational execution is fully ours. You set the direction; we run the engine. Here's the clean split.</p>
+
+      <div class="panel" style="margin-top:22px">
+        <div class="respsplit">
+          <div class="respcol us">
+            <h3>◆ We own</h3>
+            <ul>
+              <li>Operational execution — the entire engine, end to end</li>
+              <li>Day-to-day workflow management (you're removed by design)</li>
+              <li>System build, QA, and ongoing monitoring</li>
+              <li>The Weekly Operations Brief &amp; all reporting</li>
+              <li>Routing patient situations — escalating only when context truly needs the owner</li>
+            </ul>
+          </div>
+          <div class="respcol you">
+            <h3>◆ You own</h3>
+            <ul>
+              <li>Strategic direction — you set the North Star metric</li>
+              <li>System access &amp; approvals during install (transferred at M2)</li>
+              <li>One named single point of contact during the 30-day install</li>
+              <li>Reviewing the Weekly Brief (10 min) &amp; the Monthly Strategic Review</li>
+              <li>Staying out of the operational layer unless you choose to enter it</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="eyebrow" style="margin-bottom:10px">Communication cadence</div>
+        <table class="ledger">
+          <thead><tr><th>Touchpoint</th><th>When</th><th>Length</th><th>Purpose</th></tr></thead>
+          <tbody>
+            <tr><td class="leakname">Kickoff Call</td><td class="mono">Day 1–2</td><td class="mono">45 min</td><td>Alignment, North Star, success criteria</td></tr>
+            <tr><td class="leakname">Audit Delivery Call</td><td class="mono">End Week 1</td><td class="mono">60 min</td><td>Walk through Operations Map + Leak Ledger</td></tr>
+            <tr><td class="leakname">Build-week checkpoints</td><td class="mono">Week 2</td><td class="mono">&lt;10 min</td><td>Approvals only — never status meetings</td></tr>
+            <tr><td class="leakname">Mid-Engagement Sync</td><td class="mono">Mid Week 3</td><td class="mono">30 min</td><td>Course-correct anything off-track</td></tr>
+            <tr><td class="leakname">30-Day Review</td><td class="mono">End Week 4</td><td class="mono">60 min</td><td>Full recovery walkthrough + Month 2 decision</td></tr>
+            <tr><td class="leakname">Weekly Operations Brief</td><td class="mono">Every Monday</td><td class="mono">10 min</td><td>The scorecard. Numbers, not narrative.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ---------- GLOSSARY ---------- -->
+    <section class="page" data-page="glossary">
+      <div class="eyebrow">The in-flight terms you'll hear</div>
+      <h1 class="title">Glossary.</h1>
+      <p class="lede">Every term we use throughout the engagement, in plain language. No black boxes.</p>
+      <div class="panel gloss" style="margin-top:22px">
+        <dl id="glossList"></dl>
+      </div>
+    </section>
+
+    <!-- ---------- INTAKE ---------- -->
+    <section class="page" data-page="intake">
+      <div class="eyebrow">Phase 0 · Pre-audit intake</div>
+      <h1 class="title">Practice intake.</h1>
+      <p class="lede">This is the only real time we ask of you up front — about 10 minutes. Pass A is your practice profile. Pass B (the leak diagnostic) we complete with you during the audit, but feel free to pre-fill anything you know.</p>
+
+      <div class="formnote" style="margin-top:20px">
+        <span class="ic">🔒</span>
+        <span><b>HIPAA note:</b> don't enter any patient names or PHI here — we only need counts and ranges. All patient-facing messaging we build runs on HIPAA-compliant, BAA-covered tooling.</span>
+      </div>
+
+      <form id="intakeForm">
+        <!-- PASS A -->
+        <fieldset>
+          <legend>Pass A · Practice profile</legend>
+          <div class="fgrid">
+            <div class="field"><label>Practice name</label><input name="practice" placeholder="Bright Smile Dental"></div>
+            <div class="field"><label>Website</label><input name="website" placeholder="https://"></div>
+            <div class="field"><label>Number of locations</label><input name="locations" type="number" min="1" placeholder="1"></div>
+            <div class="field"><label>Operatories / chairs</label><input name="chairs" type="number" min="1" placeholder="6"></div>
+            <div class="field"><label>Dentists <span class="hint">incl. associates</span></label><input name="dentists" type="number" min="1" placeholder="2"></div>
+            <div class="field"><label>Hygienists</label><input name="hygienists" type="number" min="0" placeholder="3"></div>
+            <div class="field full">
+              <label>Specialties offered</label>
+              <div class="checkrow" data-check="specialties">
+                <label class="chk"><input type="checkbox" value="General/Family">General / Family</label>
+                <label class="chk"><input type="checkbox" value="Ortho">Ortho</label>
+                <label class="chk"><input type="checkbox" value="Implants">Implants</label>
+                <label class="chk"><input type="checkbox" value="Perio">Perio</label>
+                <label class="chk"><input type="checkbox" value="Cosmetic">Cosmetic</label>
+                <label class="chk"><input type="checkbox" value="Endo">Endo</label>
+                <label class="chk"><input type="checkbox" value="Pediatric">Pediatric</label>
+              </div>
+            </div>
+            <div class="field">
+              <label>Practice Management System (PMS)</label>
+              <select name="pms">
+                <option value="">Select…</option>
+                <option>Dentrix</option><option>Open Dental</option><option>Eaglesoft</option>
+                <option>Curve</option><option>Denticon</option><option>tab32</option><option>Other</option>
+              </select>
+            </div>
+            <div class="field"><label>Current phone system</label><input name="phone" placeholder="e.g. RingCentral, Mango, landline"></div>
+            <div class="field"><label>New patients / month <span class="hint">approx</span></label><input name="newpatients" type="number" placeholder="40"></div>
+            <div class="field"><label>Avg new-patient value ($) <span class="hint">first-year</span></label><input name="patientvalue" type="number" placeholder="1200"></div>
+            <div class="field"><label>Hygiene recall interval</label>
+              <select name="recall"><option value="">Select…</option><option>3 months</option><option>4 months</option><option>6 months</option><option>Mixed</option></select>
+            </div>
+            <div class="field"><label>In-house membership plan?</label>
+              <select name="membership"><option value="">Select…</option><option>Yes</option><option>No</option><option>Considering</option></select>
+            </div>
+            <div class="field full">
+              <label>Main lead / new-patient sources</label>
+              <div class="checkrow" data-check="sources">
+                <label class="chk"><input type="checkbox" value="Website">Website</label>
+                <label class="chk"><input type="checkbox" value="Google Ads">Google Ads</label>
+                <label class="chk"><input type="checkbox" value="Facebook/IG">Facebook / IG</label>
+                <label class="chk"><input type="checkbox" value="Organic/SEO">Organic / SEO</label>
+                <label class="chk"><input type="checkbox" value="Referrals">Referrals</label>
+                <label class="chk"><input type="checkbox" value="Insurance directories">Insurance directories</label>
+              </div>
+            </div>
+          </div>
+        </fieldset>
+
+        <!-- PASS B -->
+        <fieldset>
+          <legend>Pass B · Leak diagnostic <span style="color:var(--muted-2);font-weight:400;text-transform:none;letter-spacing:0">— we'll complete this together on the audit call</span></legend>
+          <div class="fgrid">
+            <div class="field full" style="margin-bottom:4px"><label style="color:var(--signal);font-family:var(--mono);font-size:11px;letter-spacing:.08em">P1 · NEW PATIENT CAPTURE</label></div>
+            <div class="field"><label>Avg response time to web/FB leads</label><input name="b_response" placeholder="e.g. a few hours / next day"></div>
+            <div class="field"><label>Roughly what % of calls hit voicemail?</label><input name="b_vm" placeholder="e.g. 20%"></div>
+
+            <div class="field full" style="margin-bottom:4px;margin-top:8px"><label style="color:var(--signal);font-family:var(--mono);font-size:11px;letter-spacing:.08em">P2 · CHAIR UTILIZATION &amp; SCHEDULING</label></div>
+            <div class="field"><label>No-show %</label><input name="b_noshow" placeholder="e.g. 8%"></div>
+            <div class="field"><label>How do you fill last-minute gaps today?</label><input name="b_fill" placeholder="e.g. manual calls from front desk"></div>
+
+            <div class="field full" style="margin-bottom:4px;margin-top:8px"><label style="color:var(--signal);font-family:var(--mono);font-size:11px;letter-spacing:.08em">P3 · TREATMENT ACCEPTANCE</label></div>
+            <div class="field"><label>$ of unscheduled treatment in PMS <span class="hint">if known</span></label><input name="b_unsched" placeholder="e.g. $90,000"></div>
+            <div class="field"><label>Case acceptance rate</label><input name="b_acceptance" placeholder="e.g. 45%"></div>
+
+            <div class="field full" style="margin-bottom:4px;margin-top:8px"><label style="color:var(--signal);font-family:var(--mono);font-size:11px;letter-spacing:.08em">P4 · RECALL &amp; REACTIVATION</label></div>
+            <div class="field"><label># overdue hygiene patients <span class="hint">approx</span></label><input name="b_overdue" placeholder="e.g. 600"></div>
+            <div class="field"><label># lapsed patients (18mo+)</label><input name="b_lapsed" placeholder="e.g. 1,200"></div>
+
+            <div class="field full" style="margin-bottom:4px;margin-top:8px"><label style="color:var(--signal);font-family:var(--mono);font-size:11px;letter-spacing:.08em">P5 · PRACTICE INTELLIGENCE</label></div>
+            <div class="field full"><label>Do you track production vs. collections daily, and by source?</label><textarea name="b_intel" placeholder="Tell us what you can see today vs. what's a black box."></textarea></div>
+
+            <div class="field full" style="margin-top:8px"><label>If we could fix only ONE thing in 30 days, what would it be?</label><textarea name="b_priority" placeholder="Your single biggest operational pain."></textarea></div>
+          </div>
+        </fieldset>
+
+        <div class="btn-row">
+          <button type="button" class="btn green" id="intakeSubmit">Submit intake</button>
+          <button type="button" class="btn ghost" id="intakeDownload">Download as text</button>
+          <span id="intakeMsg" class="mono" style="font-size:12px;color:var(--signal)"></span>
+        </div>
+      </form>
+
+      <div class="foot">
+        <span>Phase 0 · Pre-audit intake</span>
+        <span>Triggers M0 — Engagement Live</span>
+      </div>
+    </section>
+
+  </main>
+</div>
+</div>
+
+</body>
+</html>
